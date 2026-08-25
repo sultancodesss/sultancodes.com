@@ -1,0 +1,177 @@
+/* ═══════════════════════════════════════════
+   Global Design Tokens & Resets
+═══════════════════════════════════════════ */
+
+:root {
+  --purple:      #8a2be2;
+  --purple-deep: #6a0dad;
+  --pink:        #ff1493;
+  --cyan:        #00bfff;
+  --gold:        #ffd700;
+  --bg-dark:     #000000;
+  --bg-mid:      #0a0015;
+  --bg-deep:     #160a39;
+  --glass:       rgba(255,255,255,0.04);
+  --glass-border:rgba(138,43,226,0.18);
+  --text:        #ffffff;
+  --text-muted:  rgba(255,255,255,0.5);
+  --radius-sm:   8px;
+  --radius-md:   16px;
+  --radius-lg:   24px;
+  --radius-pill: 50px;
+  --shadow-glow: 0 0 30px rgba(138,43,226,0.35);
+  --transition:  0.3s cubic-bezier(0.25,0.46,0.45,0.94);
+}
+
+/* ── Reset ── */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+}
+
+body {
+  font-family: 'Inter', Arial, Helvetica, sans-serif;
+  background: linear-gradient(135deg, var(--bg-dark), var(--bg-mid), var(--bg-deep));
+  background-attachment: fixed;
+  color: var(--text);
+  overflow-x: hidden;
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ── Custom scrollbar ── */
+::-webkit-scrollbar        { width: 5px; }
+::-webkit-scrollbar-track  { background: var(--bg-mid); }
+::-webkit-scrollbar-thumb  {
+  background: linear-gradient(180deg, var(--purple), var(--pink));
+  border-radius: 10px;
+}
+
+/* ── Selection ── */
+::selection {
+  background: rgba(138,43,226,0.45);
+  color: #fff;
+}
+
+/* ── Global focus ── */
+:focus-visible {
+  outline: 2px solid var(--purple);
+  outline-offset: 3px;
+}
+
+/* ── Gradient text utility ── */
+.gradient-text {
+  background: linear-gradient(135deg, var(--purple), var(--pink), var(--cyan));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* ── Shared section wrapper ── */
+.section-wrapper {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* ── Shared button styles ── */
+.btn-primary {
+  background: linear-gradient(135deg, var(--purple), var(--purple-deep));
+  color: #fff;
+  padding: 14px 32px;
+  border: none;
+  border-radius: var(--radius-pill);
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: var(--transition);
+  box-shadow: 0 4px 20px rgba(138,43,226,0.4);
+  font-family: inherit;
+}
+.btn-primary:hover {
+  box-shadow: 0 8px 30px rgba(138,43,226,0.65);
+  transform: translateY(-2px);
+}
+
+.btn-outline {
+  background: transparent;
+  color: #fff;
+  padding: 14px 32px;
+  border: 2px solid rgba(138,43,226,0.5);
+  border-radius: var(--radius-pill);
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: var(--transition);
+  backdrop-filter: blur(6px);
+  font-family: inherit;
+}
+.btn-outline:hover {
+  background: rgba(138,43,226,0.15);
+  border-color: var(--purple);
+  box-shadow: 0 4px 20px rgba(138,43,226,0.3);
+  transform: translateY(-2px);
+}
+
+/* ── Shared section heading ── */
+.section-title {
+  font-size: clamp(1.8rem, 4.5vw, 3rem);
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  line-height: 1.15;
+}
+.section-subtitle {
+  color: var(--text-muted);
+  font-size: clamp(0.85rem, 1.6vw, 1rem);
+  line-height: 1.7;
+  max-width: 520px;
+  margin-top: 10px;
+}
+
+/* ── Shared card glass ── */
+.glass-card {
+  background: var(--glass);
+  border: 1px solid var(--glass-border);
+  border-radius: var(--radius-md);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  transition: var(--transition);
+}
+.glass-card:hover {
+  border-color: rgba(138,43,226,0.4);
+  box-shadow: var(--shadow-glow);
+}
+
+/* ── Global animations ── */
+@keyframes float {
+  0%,100% { transform: translateY(0); }
+  50%      { transform: translateY(-14px); }
+}
+@keyframes pulseGlow {
+  0%,100% { opacity:0.5; transform:scale(1); }
+  50%     { opacity:0.9; transform:scale(1.06); }
+}
+@keyframes blink {
+  50% { opacity:0; }
+}
+@keyframes slideDown {
+  from { transform:translateY(-100%); opacity:0; }
+  to   { transform:translateY(0);     opacity:1; }
+}
+@keyframes shimmer {
+  0%   { background-position: -200% center; }
+  100% { background-position:  200% center; }
+}
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+@keyframes fadeInUp {
+  from { opacity:0; transform:translateY(28px); }
+  to   { opacity:1; transform:translateY(0);    }
+}
