@@ -1,21 +1,42 @@
-# React + Vite
+# 🚀 Sultan Codes
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+> Personal Portfolio Website
 
-Currently, two official plugins are available:
+![Sultan Codes Portfolio](./portfolio-preview.png)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🌐 Live Website
 
-## React Compiler
+[Visit Sultan Codes](https://sultancodes-com.vercel.app/)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 👨‍💻 About
 
-## Expanding the ESLint configuration
+Sultan Codes is my personal portfolio website where I showcase my
+projects, skills, open-source contributions, and development journey.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠️ Tech Stack
 
+- React
+- JavaScript
+- CSS
+- Figma
+- Three.js
+- Node.js
 
+## ✨ Features
 
+- Modern responsive UI
+- Animated hero section
+- Projects showcase
+- Skills section
+- Activity section
+- Contact section
+- CV download
+- LaxiMind AI integration
 
-<img width="1862" height="920" alt="image" src="https://github.com/user-attachments/assets/428a4ead-5f6d-4fef-b2d9-946033364d78" />
+## 📸 Preview
+
+![Portfolio Preview](./portfolio-preview.png)
+
+## 🔗 Live Demo
+
+https://sultancodes-com.vercel.app/
