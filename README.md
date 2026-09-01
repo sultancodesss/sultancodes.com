@@ -2,7 +2,8 @@
 
 > Personal Portfolio Website
 
-![Sultan Codes Portfolio](./portfolio-preview.png)
+<img width="1862" height="920" alt="Screenshot 2026-09-01 163912" src="https://github.com/user-attachments/assets/23177f8e-c3ea-46e5-8b92-d3daff16ab24" />
+
 
 ## 🌐 Live Website
 
