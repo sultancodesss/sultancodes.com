@@ -36,7 +36,8 @@ projects, skills, open-source contributions, and development journey.
 
 ## 📸 Preview
 
-![Portfolio Preview](./portfolio-preview.png)
+<img width="1823" height="887" alt="image" src="https://github.com/user-attachments/assets/39f11f5f-a2f7-400d-bc80-11b7f10b6459" />
+
 
 ## 🔗 Live Demo
 
