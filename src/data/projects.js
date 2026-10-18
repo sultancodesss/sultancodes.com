@@ -3,6 +3,8 @@
  * Single source of truth for all portfolio projects
  */
 
+import codeImg from "../assets/code.png";
+
 const projects = [
   {
     id: "portfolio-website",
@@ -22,7 +24,7 @@ const projects = [
       "Dark theme with purple accent gradients"
     ],
     tech: ["React", "Vite", "Three.js", "React Three Fiber", "Framer Motion", "CSS3"],
-    image: "/src/assets/code.png",
+    image: codeImg,
     github: null,
     demo: null
   },
@@ -44,7 +46,7 @@ const projects = [
       "Modern UI component system"
     ],
     tech: ["Next.js", "React", "Tailwind CSS", "TypeScript"],
-    image: "/src/assets/code.png",
+    image: codeImg,
     github: null,
     demo: null
   },
@@ -66,7 +68,7 @@ const projects = [
       "Responsive mobile-first design"
     ],
     tech: ["React", "Socket.io", "Node.js", "Express", "CSS3"],
-    image: "/src/assets/code.png",
+    image: codeImg,
     github: null,
     demo: null
   },
@@ -88,7 +90,7 @@ const projects = [
       "Search by city or ZIP code"
     ],
     tech: ["JavaScript", "HTML5", "CSS3", "Weather API"],
-    image: "/src/assets/code.png",
+    image: codeImg,
     github: null,
     demo: null
   },
@@ -110,7 +112,7 @@ const projects = [
       "User-friendly web interface"
     ],
     tech: ["JavaScript", "Express", "Node.js", "Machine Learning APIs", "HTML5", "CSS3"],
-    image: "/src/assets/code.png",
+    image: codeImg,
     github: null,
     demo: "https://laxi-mind-ai-six.vercel.app/"
   },
@@ -132,7 +134,7 @@ const projects = [
       "Team collaboration features"
     ],
     tech: ["Next.js", "React", "TypeScript", "Tailwind CSS", "AI APIs", "Vercel"],
-    image: "/src/assets/code.png",
+    image: codeImg,
     github: null,
     demo: "https://loop-1-xi.vercel.app/"
   },
@@ -154,7 +156,7 @@ const projects = [
       "SQLite and PostgreSQL database support"
     ],
     tech: ["Rust", "Axum", "Tokio", "SQLx", "SQLite", "PostgreSQL", "WebSocket", "JWT"],
-    image: "/src/assets/code.png",
+    image: codeImg,
     github: null,
     demo: null
   }
