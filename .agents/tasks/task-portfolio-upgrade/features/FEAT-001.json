@@ -1,0 +1,24 @@
+{
+  "id": "FEAT-001",
+  "type": "feat",
+  "description": "Create centralized data layer for projects and skills. Establishes single source of truth for portfolio content, making future updates trivial. All 7 verified projects from Activity.jsx (Portfolio, E-Commerce Dashboard, Chat App, Weather App, LaxiMind AI, Loop, Motorcycle Safety Platform) move into projects.js with complete metadata. Skills data extracted from Activity.jsx moves into skills.js grouped by category (Programming Languages, Frontend, Backend, Databases, AI/ML, Tools, Design) WITHOUT arbitrary percentages.",
+  "status": "completed",
+  "steps": [
+    "Create src/data/projects.js with array of 7 project objects. Each object: { id, title, category (Full-Stack | AI/ML | Frontend), date, shortDesc, problem, solution, contribution, features (array), tech (array), image (path from assets), github (URL or null), demo (URL or null) }. Use code.png as default image for projects without screenshots. Dates and live URLs match Activity.jsx exactly.",
+    "Create src/data/skills.js with object grouped by category: { programmingLanguages: [{name, icon (react-icons import), color}], frontend: [...], backend: [...], databases: [...], aiMl: [...], tools: [...], design: [...] }. Include React, JavaScript, CSS3, HTML5, Node.js, Express, Git, Figma, Python from Activity.jsx. Add TypeScript, Next.js, Tailwind CSS, Rust, Axum, SQLx, PostgreSQL, SQLite, Socket.io based on project tech stacks. NO skill.level percentages.",
+    "Verify file exports: projects.js exports default array, skills.js exports default object. Confirm no syntax errors by running npm run dev - dev server should start without errors."
+  ],
+  "acceptance_criteria": [
+    "src/data/projects.js exists with 7 complete project objects matching verified project list",
+    "src/data/skills.js exists with skills grouped into 7 categories, no percentage fields",
+    "Both files export correctly and dev server starts without import errors",
+    "All project metadata is complete and accurate (no invented data)"
+  ],
+  "verification": [
+    "Run npm run dev and confirm no console errors related to data imports",
+    "Open browser DevTools console and verify no React warnings",
+    "Temporarily import both files in App.jsx (console.log) to confirm structure, then remove"
+  ],
+  "blocked_reason": null,
+  "findings": "Successfully created both data files. Projects.js contains all 7 verified projects with complete metadata. Skills.js contains skills grouped into 7 categories without arbitrary percentages. Added named exports (featuredSkills and skillCategories) to support existing component imports in About.jsx and Projects.jsx. Removed SiAxum import as it doesn't exist in react-icons/si. Build and verification completed successfully."
+}

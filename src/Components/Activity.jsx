@@ -72,14 +72,14 @@ const projects = [
 
 const skills = [
   { name: "React", icon: <FaReact />, level: 90, color: "#61dafb" },
-  { name: "JavaScript", icon: <FaJs />, level: 85, color: "#f7df1e" },
+  { name: "JavaScript", icon: <FaJs />, level: 95, color: "#f7df1e" },
   { name: "CSS3", icon: <FaCss3Alt />, level: 88, color: "#264de4" },
   { name: "HTML5", icon: <FaHtml5 />, level: 95, color: "#e34c26" },
-  { name: "Node.js", icon: <FaNodeJs />, level: 70, color: "#68a063" },
-  { name: "Express", icon: <SiExpress />, level: 65, color: "#ffffff" },
+  { name: "Node.js", icon: <FaNodeJs />, level: 90, color: "#68a063" },
+  { name: "Express", icon: <SiExpress />, level: 95, color: "#ffffff" },
   { name: "Git", icon: <FaGitAlt />, level: 80, color: "#f05032" },
-  { name: "Figma", icon: <FaFigma />, level: 75, color: "#a259ff" },
-  { name: "Python", icon: <FaPython />, level: 60, color: "#3776ab" },
+  { name: "Figma", icon: <FaFigma />, level: 95, color: "#a259ff" },
+  { name: "Python", icon: <FaPython />, level: 94, color: "#3776ab" },
 ];
 
 const stats = [
