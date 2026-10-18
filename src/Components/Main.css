@@ -310,53 +310,6 @@
 }
 
 /* ─────────────────────────────
-   Stats bar
-───────────────────────────── */
-.hero-stats {
-  position: relative;
-  z-index: 1;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 0;
-  max-width: 720px;
-  width: calc(100% - 96px);
-  margin: 0 auto 28px;
-  padding: 22px 30px;
-  background: rgba(255, 255, 255, 0.04);
-  backdrop-filter: blur(14px);
-  border-radius: 20px;
-  border: 1px solid rgba(138, 43, 226, 0.18);
-  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
-}
-
-.stat-item {
-  flex: 1;
-  text-align: center;
-  padding: 0 12px;
-}
-
-.stat-item h3 {
-  font-size: clamp(1.5rem, 3vw, 2.1rem);
-  font-weight: 900;
-  margin: 0;
-  line-height: 1;
-}
-
-.stat-item p {
-  font-size: clamp(0.68rem, 1.1vw, 0.8rem);
-  color: rgba(255, 255, 255, 0.45);
-  margin: 5px 0 0;
-}
-
-.stat-divider {
-  width: 1px;
-  height: 44px;
-  background: linear-gradient(180deg, transparent, rgba(138, 43, 226, 0.4), transparent);
-  flex-shrink: 0;
-}
-
-/* ─────────────────────────────
    Scroll indicator
 ───────────────────────────── */
 .scroll-indicator {
@@ -431,12 +384,6 @@
   .hero-float-card-left  { left: -10px; bottom: 10px; }
   .hero-float-card-right { right: -10px; top: 10px; }
 
-  .hero-stats {
-    width: calc(100% - 56px);
-    gap: 0;
-    padding: 18px 20px;
-  }
-
   .scroll-indicator { display: none; }
 }
 
@@ -460,13 +407,39 @@
     padding: 13px 24px;
     font-size: 0.9rem;
   }
+}
 
-  .hero-stats {
-    width: calc(100% - 32px);
-    padding: 16px 12px;
-    gap: 0;
-  }
+/* ── Social links ── */
+.hero-social {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-top: 28px;
+}
 
-  .stat-item h3 { font-size: 1.3rem; }
-  .stat-divider { height: 30px; }
+.hero-social-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  background: rgba(138, 43, 226, 0.1);
+  border: 1px solid rgba(138, 43, 226, 0.3);
+  border-radius: 50%;
+  color: rgba(255, 255, 255, 0.8);
+  transition: var(--transition);
+  text-decoration: none;
+}
+
+.hero-social-link:hover {
+  background: rgba(138, 43, 226, 0.2);
+  border-color: var(--purple);
+  color: #fff;
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(138, 43, 226, 0.4);
+}
+
+.hero-social-link svg {
+  width: 20px;
+  height: 20px;
 }
