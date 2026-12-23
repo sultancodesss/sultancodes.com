@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="100%" height="100%">
+  <defs>
+    <linearGradient id="chatBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0a0815"/>
+      <stop offset="50%" stop-color="#110d22"/>
+      <stop offset="100%" stop-color="#070510"/>
+    </linearGradient>
+    <linearGradient id="bubbleSender" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7c3aed"/>
+      <stop offset="100%" stop-color="#9333ea"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="750" fill="url(#chatBg)"/>
+
+  <!-- Left Sidebar: Channels & DMs -->
+  <rect x="0" y="0" width="280" height="750" fill="#0c0919" stroke="#7c3aed" stroke-opacity="0.2" stroke-width="1"/>
+  
+  <text x="24" y="44" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="20" font-weight="900" fill="#ffffff">PULSE<tspan fill="#a855f7">CHAT</tspan></text>
+  <text x="24" y="64" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="600" fill="#64748b">SOCKET.IO WORKSPACE</text>
+
+  <!-- Channels List -->
+  <text x="24" y="110" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="700" fill="#64748b">CHANNELS</text>
+  
+  <rect x="16" y="124" width="248" height="38" rx="8" fill="#1b1236"/>
+  <text x="32" y="148" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" fill="#ffffff"># general-dev</text>
+  <rect x="230" y="132" width="24" height="20" rx="10" fill="#7c3aed"/>
+  <text x="238" y="146" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="700" fill="#ffffff">3</text>
+
+  <text x="32" y="188" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="500" fill="#94a3b8"># ai-research</text>
+  <text x="32" y="228" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="500" fill="#94a3b8"># fullstack-engineers</text>
+  <text x="32" y="268" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="500" fill="#94a3b8"># announcements</text>
+
+  <!-- Online Members -->
+  <text x="24" y="324" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="700" fill="#64748b">ONLINE MEMBERS (18)</text>
+
+  <circle cx="36" cy="358" r="14" fill="#a855f7"/>
+  <circle cx="46" cy="368" r="4" fill="#10b981"/>
+  <text x="60" y="362" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600" fill="#ffffff">Sultan Codes</text>
+
+  <circle cx="36" cy="408" r="14" fill="#3b82f6"/>
+  <circle cx="46" cy="418" r="4" fill="#10b981"/>
+  <text x="60" y="412" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600" fill="#ffffff">Elena Rostova</text>
+
+  <circle cx="36" cy="458" r="14" fill="#ec4899"/>
+  <circle cx="46" cy="468" r="4" fill="#10b981"/>
+  <text x="60" y="462" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600" fill="#ffffff">Kai Tanaka</text>
+
+  <!-- Main Chat Window -->
+  <g transform="translate(280, 0)">
+    <!-- Top Channel Header -->
+    <rect x="0" y="0" width="920" height="64" fill="#0f0b1f"/>
+    <line x1="0" y1="64" x2="920" y2="64" stroke="#7c3aed" stroke-opacity="0.2" stroke-width="1"/>
+    <text x="32" y="38" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="18" font-weight="800" fill="#ffffff"># general-dev</text>
+    <text x="160" y="38" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500" fill="#94a3b8">• Low-latency bidirectional WebSocket channel active</text>
+
+    <!-- Message 1 (Incoming) -->
+    <g transform="translate(32, 96)">
+      <circle cx="20" cy="20" r="18" fill="#3b82f6"/>
+      <text x="15" y="26" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" fill="#ffffff">E</text>
+      <text x="52" y="16" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" fill="#ffffff">Elena Rostova</text>
+      <text x="160" y="16" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#64748b">10:42 AM</text>
+      
+      <rect x="52" y="26" width="540" height="54" rx="12" fill="#17112c" stroke="#7c3aed" stroke-opacity="0.25"/>
+      <text x="68" y="58" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="400" fill="#e2e8f0">
+        Just tested the Socket.io reconnection fallback. Zero packet loss on 3G simulation!
+      </text>
+
+      <rect x="52" y="86" width="60" height="24" rx="12" fill="#1b1338" stroke="#7c3aed" stroke-opacity="0.4"/>
+      <text x="62" y="102" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#ffffff">🚀 6</text>
+      <rect x="120" y="86" width="60" height="24" rx="12" fill="#1b1338" stroke="#7c3aed" stroke-opacity="0.4"/>
+      <text x="130" y="102" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#ffffff">🔥 12</text>
+    </g>
+
+    <!-- Message 2 (Outgoing / Sultan) -->
+    <g transform="translate(32, 240)">
+      <circle cx="20" cy="20" r="18" fill="url(#bubbleSender)"/>
+      <text x="15" y="26" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" fill="#ffffff">S</text>
+      <text x="52" y="16" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" fill="#a855f7">Sultan Codes <tspan font-size="10" fill="#10b981">(YOU)</tspan></text>
+      <text x="210" y="16" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#64748b">10:44 AM</text>
+      
+      <rect x="52" y="26" width="620" height="74" rx="12" fill="url(#bubbleSender)"/>
+      <text x="68" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="400" fill="#ffffff">
+        Awesome! I also added typing debouncing and room-level broadcasts.
+      </text>
+      <text x="68" y="76" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="400" fill="#ffffff">
+        Check out the payload throughput benchmark below:
+      </text>
+
+      <!-- Code Snippet Box -->
+      <rect x="52" y="112" width="620" height="88" rx="10" fill="#0c0718" stroke="#7c3aed" stroke-opacity="0.5"/>
+      <text x="68" y="136" font-family="monospace" font-size="12" fill="#38bdf8">socket.emit("benchmark:ping", { timestamp: Date.now() });</text>
+      <text x="68" y="158" font-family="monospace" font-size="12" fill="#10b981">// Output: RTT &lt; 14ms across 1,000 concurrent socket connections</text>
+      <text x="68" y="180" font-family="monospace" font-size="12" fill="#a855f7">// Architecture: Node.js cluster + Redis Pub/Sub adapter</text>
+    </g>
+
+    <!-- Typing Indicator Strip -->
+    <g transform="translate(84, 520)">
+      <circle cx="10" cy="10" r="4" fill="#a855f7"/>
+      <circle cx="22" cy="10" r="4" fill="#a855f7" opacity="0.6"/>
+      <circle cx="34" cy="10" r="4" fill="#a855f7" opacity="0.3"/>
+      <text x="48" y="14" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-style="italic" fill="#94a3b8">Kai Tanaka is typing...</text>
+    </g>
+
+    <!-- Message Input Bar -->
+    <g transform="translate(32, 550)">
+      <rect width="840" height="60" rx="14" fill="#150f28" stroke="#7c3aed" stroke-opacity="0.4" stroke-width="1.5"/>
+      <text x="24" y="36" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" fill="#64748b">Write a message in #general-dev...</text>
+      
+      <!-- Send Button -->
+      <rect x="760" y="12" width="64" height="36" rx="8" fill="url(#bubbleSender)"/>
+      <text x="778" y="35" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700" fill="#ffffff">Send</text>
+    </g>
+  </g>
+</svg>

@@ -6,7 +6,7 @@ import Main from "./Components/Main";
 import Navbar from "./Components/Navbar";
 import About from "./Components/About";
 import Service from "./Components/Service";
-import Projects from "./Components/Projects";
+import Activity from "./Components/Activity";
 import Experience from "./Components/Experience";
 import Contact from "./Components/Contact";
 import Footer from "./Components/Footer";
@@ -18,7 +18,7 @@ function HomePage() {
       <Main />
       <About />
       <Service />
-      <Projects />
+      <Activity />
       <Experience />
       <Contact />
     </>

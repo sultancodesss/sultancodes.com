@@ -1,0 +1,29 @@
+{
+  "project_type": "React + Vite SPA with Three.js 3D backgrounds, Framer Motion animations, React Router DOM",
+  "language": "JavaScript (JSX)",
+  "build_system": "Vite - npm run build compiles, npm run dev starts dev server on localhost:5173",
+  "test_framework": "None present - no test suite in package.json",
+  "build_command": "npm run build",
+  "test_command": "npm run lint (ESLint only - no unit/integration tests)",
+  "verification_instructions": "1. Run npm run dev and verify localhost:5173 loads without errors. 2. Check browser console for React warnings/errors. 3. Test responsive behavior on mobile viewport (360px) and desktop (1920px). 4. Verify all section IDs are present and scrolling works. 5. Verify images load correctly. 6. Run npm run build and confirm no build errors.",
+  "snapshot_or_generated_files": "None - no generated files checked into version control",
+  "environment_constraints": "3D Scene3D.jsx uses Three.js and must remain performant - avoid adding complexity. Preserve existing animations and glassmorphism aesthetic. Never restart dev server during implementation (changes hot-reload). All images must use existing assets in src/assets/ and public/.",
+  "contribution_requirements": "No formal AGENTS.md or CONTRIBUTING.md exists. Standard React practices apply. Keep components in src/Components/, maintain existing CSS module pattern (ComponentName.jsx + ComponentName.css), preserve design tokens in src/index.css. Respect prefers-reduced-motion for animations.",
+  "key_patterns": "Components use Framer Motion for animations (motion.div, variants, whileInView, viewport={{once:true}}). Design tokens in :root (--purple, --bg-dark, etc). Glass cards use rgba backgrounds + backdrop-filter. Section pattern: eyebrow label, gradient-text heading, subtitle. Navigation uses smooth scroll to section IDs. Hamburger menu for mobile. Footer mirrors nav structure.",
+  "relevant_files": [
+    "src/App.jsx - routing and HomePage component composition",
+    "src/Components/Main.jsx + Main.css - hero section (HAS FAKE STATS TO REMOVE)",
+    "src/Components/Activity.jsx + Activity.css - contains projects timeline, skills with arbitrary percentages, random heatmap (ALL NEED REMOVAL/REPLACEMENT)",
+    "src/Components/Service.jsx + Service.css - services section (KEEP AS-IS)",
+    "src/Components/Contact.jsx + Contact.css - contact form (KEEP AS-IS)",
+    "src/Components/Navbar.jsx + Navbar.css - needs new section links",
+    "src/Components/Footer.jsx + Footer.css - needs updated nav links + back-to-top",
+    "src/Components/Scene3D.jsx - Three.js background (DO NOT MODIFY)",
+    "src/index.css - global design tokens and utilities",
+    "index.html - metadata needs update",
+    "src/assets/sultan.png - Sultan's portrait photo",
+    "src/assets/code.png - placeholder for project screenshots",
+    "public/hero.png - another asset option"
+  ],
+  "directory_structure": "src/Components/ - all React components | src/assets/ - images | public/ - static assets | src/index.css - global styles | src/App.jsx - router setup | src/main.jsx - React entry point"
+}

@@ -1,0 +1,171 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="100%" height="100%">
+  <defs>
+    <linearGradient id="skyBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070c1d"/>
+      <stop offset="50%" stop-color="#0c1736"/>
+      <stop offset="100%" stop-color="#040711"/>
+    </linearGradient>
+    <linearGradient id="sunGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fbbf24"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+    <linearGradient id="cloudGlow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#818cf8"/>
+    </linearGradient>
+    <linearGradient id="tempArea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="750" fill="url(#skyBg)"/>
+
+  <!-- Top App Navigation Bar -->
+  <rect x="0" y="0" width="1200" height="64" fill="#0b132b" opacity="0.95"/>
+  <line x1="0" y1="64" x2="1200" y2="64" stroke="#1d4ed8" stroke-opacity="0.3" stroke-width="1"/>
+
+  <circle cx="48" cy="32" r="14" fill="url(#sunGrad)"/>
+  <text x="74" y="38" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="20" font-weight="800" fill="#ffffff">ATMOS<tspan fill="#38bdf8">WEATHER</tspan></text>
+  <text x="240" y="38" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" fill="#94a3b8">DYNAMIC METEOROLOGICAL ENGINE</text>
+
+  <!-- Location Search Bar in Nav -->
+  <rect x="680" y="16" width="300" height="32" rx="16" fill="#172554" stroke="#38bdf8" stroke-opacity="0.4"/>
+  <text x="704" y="37" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#93c5fd">🔍 Search city, state, or coordinates...</text>
+
+  <rect x="1000" y="16" width="150" height="32" rx="16" fill="#1e3a8a"/>
+  <text x="1018" y="37" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="700" fill="#ffffff">📍 Auto Geolocation</text>
+
+  <!-- Main Hero Weather Card -->
+  <g transform="translate(48, 86)">
+    <rect width="640" height="340" rx="20" fill="#0f1f44" stroke="#38bdf8" stroke-opacity="0.3" stroke-width="1"/>
+    
+    <!-- City & Time -->
+    <text x="32" y="52" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="28" font-weight="900" fill="#ffffff">San Francisco, CA</text>
+    <text x="32" y="78" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="500" fill="#93c5fd">Monday, 02:45 PM • Scattered Clouds &amp; Mild Breeze</text>
+
+    <!-- Temperature Display -->
+    <text x="32" y="180" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="96" font-weight="900" fill="#ffffff">22<tspan font-size="44" fill="#38bdf8">°C</tspan></text>
+
+    <!-- Sun & Cloud Illustration -->
+    <g transform="translate(420, 60)">
+      <circle cx="80" cy="50" r="45" fill="url(#sunGrad)"/>
+      <path d="M 40 120 C 20 120 10 100 25 85 C 20 60 45 45 70 55 C 85 30 130 35 140 65 C 165 65 175 90 160 110 C 170 120 160 135 145 135 L 40 135 Z" fill="#e0f2fe" opacity="0.9"/>
+    </g>
+
+    <!-- Weather Sub-metrics -->
+    <g transform="translate(32, 240)">
+      <rect width="120" height="64" rx="10" fill="#172b5c"/>
+      <text x="14" y="24" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#93c5fd">WIND</text>
+      <text x="14" y="48" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="800" fill="#ffffff">18 km/h NW</text>
+
+      <g transform="translate(140, 0)">
+        <rect width="120" height="64" rx="10" fill="#172b5c"/>
+        <text x="14" y="24" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#93c5fd">HUMIDITY</text>
+        <text x="14" y="48" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="800" fill="#ffffff">64%</text>
+      </g>
+
+      <g transform="translate(280, 0)">
+        <rect width="120" height="64" rx="10" fill="#172b5c"/>
+        <text x="14" y="24" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#93c5fd">AIR QUALITY</text>
+        <text x="14" y="48" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="800" fill="#10b981">24 AQI (Clean)</text>
+      </g>
+
+      <g transform="translate(420, 0)">
+        <rect width="120" height="64" rx="10" fill="#172b5c"/>
+        <text x="14" y="24" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#93c5fd">UV INDEX</text>
+        <text x="14" y="48" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="800" fill="#fbbf24">4 (Moderate)</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- Hourly Temperature Curve Card -->
+  <g transform="translate(712, 86)">
+    <rect width="440" height="340" rx="20" fill="#0f1f44" stroke="#38bdf8" stroke-opacity="0.3" stroke-width="1"/>
+    <text x="24" y="38" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="700" fill="#ffffff">Hourly Temperature Outlook</text>
+    
+    <!-- Path curve -->
+    <path d="M 40 220 Q 100 160 160 140 T 260 180 T 360 240 L 400 250 L 400 280 L 40 280 Z" fill="url(#tempArea)"/>
+    <path d="M 40 220 Q 100 160 160 140 T 260 180 T 360 240 L 400 250" fill="none" stroke="#38bdf8" stroke-width="3"/>
+    
+    <circle cx="160" cy="140" r="5" fill="#fbbf24"/>
+    <text x="148" y="125" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="800" fill="#fbbf24">24°</text>
+
+    <!-- X labels -->
+    <text x="35" y="300" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#93c5fd">03 PM</text>
+    <text x="115" y="300" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#93c5fd">05 PM</text>
+    <text x="195" y="300" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#93c5fd">07 PM</text>
+    <text x="275" y="300" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#93c5fd">09 PM</text>
+    <text x="355" y="300" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#93c5fd">11 PM</text>
+  </g>
+
+  <!-- 7-Day Outlook Strip -->
+  <g transform="translate(48, 450)">
+    <rect width="1104" height="250" rx="20" fill="#0c1736" stroke="#38bdf8" stroke-opacity="0.3" stroke-width="1"/>
+    <text x="24" y="38" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="17" font-weight="700" fill="#ffffff">7-Day Extended Forecast</text>
+
+    <!-- Forecast Columns -->
+    <!-- Day 1 -->
+    <g transform="translate(40, 60)">
+      <rect width="130" height="160" rx="12" fill="#142654"/>
+      <text x="44" y="28" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700" fill="#38bdf8">TODAY</text>
+      <circle cx="65" cy="65" r="20" fill="url(#sunGrad)"/>
+      <text x="42" y="115" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="18" font-weight="800" fill="#ffffff">22° / 14°</text>
+      <text x="42" y="138" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#93c5fd">Sunny</text>
+    </g>
+
+    <!-- Day 2 -->
+    <g transform="translate(190, 60)">
+      <rect width="130" height="160" rx="12" fill="#142654"/>
+      <text x="50" y="28" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700" fill="#ffffff">TUE</text>
+      <circle cx="65" cy="65" r="18" fill="#38bdf8"/>
+      <text x="42" y="115" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="18" font-weight="800" fill="#ffffff">19° / 12°</text>
+      <text x="42" y="138" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#93c5fd">Rain 40%</text>
+    </g>
+
+    <!-- Day 3 -->
+    <g transform="translate(340, 60)">
+      <rect width="130" height="160" rx="12" fill="#142654"/>
+      <text x="48" y="28" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700" fill="#ffffff">WED</text>
+      <circle cx="65" cy="65" r="18" fill="#60a5fa"/>
+      <text x="42" y="115" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="18" font-weight="800" fill="#ffffff">21° / 13°</text>
+      <text x="42" y="138" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#93c5fd">Cloudy</text>
+    </g>
+
+    <!-- Day 4 -->
+    <g transform="translate(490, 60)">
+      <rect width="130" height="160" rx="12" fill="#142654"/>
+      <text x="48" y="28" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700" fill="#ffffff">THU</text>
+      <circle cx="65" cy="65" r="20" fill="url(#sunGrad)"/>
+      <text x="42" y="115" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="18" font-weight="800" fill="#ffffff">25° / 15°</text>
+      <text x="42" y="138" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#93c5fd">Clear Sky</text>
+    </g>
+
+    <!-- Day 5 -->
+    <g transform="translate(640, 60)">
+      <rect width="130" height="160" rx="12" fill="#142654"/>
+      <text x="52" y="28" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700" fill="#ffffff">FRI</text>
+      <circle cx="65" cy="65" r="20" fill="url(#sunGrad)"/>
+      <text x="42" y="115" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="18" font-weight="800" fill="#ffffff">26° / 16°</text>
+      <text x="42" y="138" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#93c5fd">Sunny</text>
+    </g>
+
+    <!-- Day 6 -->
+    <g transform="translate(790, 60)">
+      <rect width="130" height="160" rx="12" fill="#142654"/>
+      <text x="50" y="28" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700" fill="#ffffff">SAT</text>
+      <circle cx="65" cy="65" r="18" fill="#38bdf8"/>
+      <text x="42" y="115" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="18" font-weight="800" fill="#ffffff">23° / 15°</text>
+      <text x="42" y="138" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#93c5fd">Breezy</text>
+    </g>
+
+    <!-- Day 7 -->
+    <g transform="translate(940, 60)">
+      <rect width="130" height="160" rx="12" fill="#142654"/>
+      <text x="48" y="28" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700" fill="#ffffff">SUN</text>
+      <circle cx="65" cy="65" r="20" fill="url(#sunGrad)"/>
+      <text x="42" y="115" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="18" font-weight="800" fill="#ffffff">24° / 14°</text>
+      <text x="42" y="138" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#93c5fd">Clear</text>
+    </g>
+  </g>
+</svg>

@@ -5,8 +5,9 @@ import "./Navbar.css";
 
 const NAV_LINKS = [
   { id: "hero-section", label: "Home" },
-  { id: "service-section", label: "Services" },
-  { id: "activity-section", label: "Activity" },
+  { id: "about-section", label: "About" },
+  { id: "projects-section", label: "Projects" },
+  { id: "experience-section", label: "Experience" },
   { id: "contact-section", label: "Contact" },
 ];
 
@@ -97,17 +98,6 @@ function Navbar() {
             )}
           </a>
         ))}
-
-        {/* LaxiMind AI external pill */}
-        <a
-          href="https://laxi-mind-ai-six.vercel.app/"
-          className="nav-link-external"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <span className="ext-dot" />
-          LaxiMind AI ↗
-        </a>
       </div>
 
       {/* ── Hamburger ── */}
@@ -148,19 +138,6 @@ function Navbar() {
                 {label}
               </motion.a>
             ))}
-
-            <motion.a
-              href="https://laxi-mind-ai-six.vercel.app/"
-              className="nav-link-mobile nav-link-mobile-ext"
-              target="_blank"
-              rel="noopener noreferrer"
-              initial={{ opacity: 0, x: -20 }}
-              animate={{ opacity: 1, x: 0 }}
-              transition={{ delay: NAV_LINKS.length * 0.07 }}
-            >
-              <span className="ext-dot" />
-              LaxiMind AI ↗
-            </motion.a>
           </motion.div>
         )}
       </AnimatePresence>

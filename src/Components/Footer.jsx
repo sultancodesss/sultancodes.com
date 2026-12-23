@@ -13,20 +13,25 @@ const NAV_COLS = [
     heading: "Navigation",
     links: [
       { label: "Home", id: "hero-section" },
-      { label: "Services", id: "service-section" },
-      { label: "Activity", id: "activity-section" },
+      { label: "About", id: "about-section" },
+      { label: "Projects", id: "projects-section" },
+      { label: "Experience", id: "experience-section" },
       { label: "Contact", id: "contact-section" },
     ],
   },
   {
-    heading: "Projects",
+    heading: "Featured Projects",
     links: [
       {
-        label: "LaxiMind AI ↗",
+        label: "Loop AI ↗",
+        href: "https://loop-1-xi.vercel.app/",
+        external: true,
+      },
+      {
+        label: "LexiMind AI ↗",
         href: "https://laxi-mind-ai-six.vercel.app/",
         external: true,
       },
-      { label: "Portfolio", href: "#", external: false },
     ],
   },
 ];

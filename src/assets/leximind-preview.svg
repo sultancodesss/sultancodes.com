@@ -1,0 +1,215 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="100%" height="100%">
+  <defs>
+    <linearGradient id="lexiBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0a0614"/>
+      <stop offset="50%" stop-color="#120822"/>
+      <stop offset="100%" stop-color="#07040d"/>
+    </linearGradient>
+    <linearGradient id="purpleGold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#9333ea"/>
+      <stop offset="50%" stop-color="#c084fc"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+    <linearGradient id="waveGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#9333ea"/>
+      <stop offset="50%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#a855f7"/>
+    </linearGradient>
+    <filter id="glowLexi" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="750" fill="url(#lexiBg)"/>
+  <circle cx="200" cy="150" r="240" fill="#9333ea" opacity="0.14" filter="url(#glowLexi)"/>
+  <circle cx="1000" cy="500" r="280" fill="#f59e0b" opacity="0.08" filter="url(#glowLexi)"/>
+
+  <!-- Top App Navigation Bar -->
+  <rect x="0" y="0" width="1200" height="64" fill="#0e071c" opacity="0.95"/>
+  <line x1="0" y1="64" x2="1200" y2="64" stroke="#9333ea" stroke-opacity="0.3" stroke-width="1"/>
+
+  <!-- Logo -->
+  <rect x="44" y="18" width="28" height="28" rx="8" fill="url(#purpleGold)"/>
+  <text x="48" y="38" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="18" font-weight="900" fill="#ffffff">§</text>
+  <text x="82" y="38" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="20" font-weight="800" fill="#ffffff" letter-spacing="0.5">LexiMind <tspan fill="#f59e0b">AI</tspan></text>
+  <text x="210" y="38" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" fill="#a855f7" letter-spacing="0.5">LEGAL TRANSCRIPTION &amp; TRANSLATION</text>
+
+  <!-- Case Header -->
+  <rect x="520" y="16" width="320" height="32" rx="8" fill="#1b0f33" stroke="#9333ea" stroke-opacity="0.4"/>
+  <circle cx="538" cy="32" r="5" fill="#f59e0b"/>
+  <text x="552" y="37" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" fill="#e2e8f0">Case #2026-CV-884 • Deposition 03</text>
+
+  <!-- Audio Player / Waveform Strip -->
+  <g transform="translate(48, 86)">
+    <rect width="1104" height="96" rx="16" fill="#130924" stroke="#9333ea" stroke-opacity="0.3" stroke-width="1"/>
+    
+    <!-- Play Button -->
+    <circle cx="48" cy="48" r="24" fill="url(#purpleGold)"/>
+    <polygon points="42,38 58,48 42,58" fill="#ffffff"/>
+
+    <!-- Waveform Bars -->
+    <g transform="translate(96, 28)">
+      <!-- Waveform simulated bars -->
+      <line x1="0" y1="20" x2="0" y2="40" stroke="#a855f7" stroke-width="3" stroke-linecap="round"/>
+      <line x1="10" y1="12" x2="10" y2="48" stroke="#a855f7" stroke-width="3" stroke-linecap="round"/>
+      <line x1="20" y1="5" x2="20" y2="55" stroke="#a855f7" stroke-width="3" stroke-linecap="round"/>
+      <line x1="30" y1="18" x2="30" y2="42" stroke="#a855f7" stroke-width="3" stroke-linecap="round"/>
+      <line x1="40" y1="2" x2="40" y2="58" stroke="#38bdf8" stroke-width="3" stroke-linecap="round"/>
+      <line x1="50" y1="14" x2="50" y2="46" stroke="#38bdf8" stroke-width="3" stroke-linecap="round"/>
+      <line x1="60" y1="22" x2="60" y2="38" stroke="#38bdf8" stroke-width="3" stroke-linecap="round"/>
+      <line x1="70" y1="8" x2="70" y2="52" stroke="#38bdf8" stroke-width="3" stroke-linecap="round"/>
+      <line x1="80" y1="4" x2="80" y2="56" stroke="#a855f7" stroke-width="3" stroke-linecap="round"/>
+      <line x1="90" y1="16" x2="90" y2="44" stroke="#a855f7" stroke-width="3" stroke-linecap="round"/>
+      <line x1="100" y1="10" x2="100" y2="50" stroke="#a855f7" stroke-width="3" stroke-linecap="round"/>
+      <line x1="110" y1="2" x2="110" y2="58" stroke="#f59e0b" stroke-width="3" stroke-linecap="round"/>
+      <line x1="120" y1="18" x2="120" y2="42" stroke="#f59e0b" stroke-width="3" stroke-linecap="round"/>
+      <line x1="130" y1="8" x2="130" y2="52" stroke="#f59e0b" stroke-width="3" stroke-linecap="round"/>
+      <line x1="140" y1="24" x2="140" y2="36" stroke="#f59e0b" stroke-width="3" stroke-linecap="round"/>
+      <line x1="150" y1="12" x2="150" y2="48" stroke="#a855f7" stroke-width="3" stroke-linecap="round"/>
+      <line x1="160" y1="5" x2="160" y2="55" stroke="#a855f7" stroke-width="3" stroke-linecap="round"/>
+      <line x1="170" y1="15" x2="170" y2="45" stroke="#38bdf8" stroke-width="3" stroke-linecap="round"/>
+      <line x1="180" y1="2" x2="180" y2="58" stroke="#38bdf8" stroke-width="3" stroke-linecap="round"/>
+      <line x1="190" y1="20" x2="190" y2="40" stroke="#38bdf8" stroke-width="3" stroke-linecap="round"/>
+      <line x1="200" y1="10" x2="200" y2="50" stroke="#a855f7" stroke-width="3" stroke-linecap="round"/>
+      <line x1="210" y1="4" x2="210" y2="56" stroke="#a855f7" stroke-width="3" stroke-linecap="round"/>
+      <line x1="220" y1="16" x2="220" y2="44" stroke="#a855f7" stroke-width="3" stroke-linecap="round"/>
+      <line x1="230" y1="22" x2="230" y2="38" stroke="#a855f7" stroke-width="3" stroke-linecap="round"/>
+      <line x1="240" y1="8" x2="240" y2="52" stroke="#f59e0b" stroke-width="3" stroke-linecap="round"/>
+      <line x1="250" y1="2" x2="250" y2="58" stroke="#f59e0b" stroke-width="3" stroke-linecap="round"/>
+      <line x1="260" y1="14" x2="260" y2="46" stroke="#f59e0b" stroke-width="3" stroke-linecap="round"/>
+      <line x1="270" y1="18" x2="270" y2="42" stroke="#f59e0b" stroke-width="3" stroke-linecap="round"/>
+      <line x1="280" y1="5" x2="280" y2="55" stroke="#a855f7" stroke-width="3" stroke-linecap="round"/>
+      <line x1="290" y1="12" x2="290" y2="48" stroke="#a855f7" stroke-width="3" stroke-linecap="round"/>
+      <line x1="300" y1="2" x2="300" y2="58" stroke="#38bdf8" stroke-width="3" stroke-linecap="round"/>
+      <line x1="310" y1="16" x2="310" y2="44" stroke="#38bdf8" stroke-width="3" stroke-linecap="round"/>
+      <line x1="320" y1="22" x2="320" y2="38" stroke="#38bdf8" stroke-width="3" stroke-linecap="round"/>
+      <line x1="330" y1="8" x2="330" y2="52" stroke="#a855f7" stroke-width="3" stroke-linecap="round"/>
+      <line x1="340" y1="4" x2="340" y2="56" stroke="#a855f7" stroke-width="3" stroke-linecap="round"/>
+      <line x1="350" y1="15" x2="350" y2="45" stroke="#a855f7" stroke-width="3" stroke-linecap="round"/>
+      <line x1="360" y1="2" x2="360" y2="58" stroke="#f59e0b" stroke-width="3" stroke-linecap="round"/>
+      <line x1="370" y1="10" x2="370" y2="50" stroke="#f59e0b" stroke-width="3" stroke-linecap="round"/>
+      <line x1="380" y1="18" x2="380" y2="42" stroke="#a855f7" stroke-width="3" stroke-linecap="round"/>
+      <line x1="390" y1="6" x2="390" y2="54" stroke="#a855f7" stroke-width="3" stroke-linecap="round"/>
+      <line x1="400" y1="20" x2="400" y2="40" stroke="#38bdf8" stroke-width="3" stroke-linecap="round"/>
+      <line x1="410" y1="2" x2="410" y2="58" stroke="#38bdf8" stroke-width="3" stroke-linecap="round"/>
+      <line x1="420" y1="14" x2="420" y2="46" stroke="#38bdf8" stroke-width="3" stroke-linecap="round"/>
+      <line x1="430" y1="24" x2="430" y2="36" stroke="#a855f7" stroke-width="3" stroke-linecap="round"/>
+      <line x1="440" y1="8" x2="440" y2="52" stroke="#a855f7" stroke-width="3" stroke-linecap="round"/>
+      <line x1="450" y1="4" x2="450" y2="56" stroke="#a855f7" stroke-width="3" stroke-linecap="round"/>
+      <line x1="460" y1="12" x2="460" y2="48" stroke="#f59e0b" stroke-width="3" stroke-linecap="round"/>
+      <line x1="470" y1="2" x2="470" y2="58" stroke="#f59e0b" stroke-width="3" stroke-linecap="round"/>
+      <line x1="480" y1="16" x2="480" y2="44" stroke="#f59e0b" stroke-width="3" stroke-linecap="round"/>
+      <line x1="490" y1="22" x2="490" y2="38" stroke="#a855f7" stroke-width="3" stroke-linecap="round"/>
+      <line x1="500" y1="6" x2="500" y2="54" stroke="#a855f7" stroke-width="3" stroke-linecap="round"/>
+      <line x1="510" y1="14" x2="510" y2="46" stroke="#38bdf8" stroke-width="3" stroke-linecap="round"/>
+      <line x1="520" y1="2" x2="520" y2="58" stroke="#38bdf8" stroke-width="3" stroke-linecap="round"/>
+      <line x1="530" y1="18" x2="530" y2="42" stroke="#a855f7" stroke-width="3" stroke-linecap="round"/>
+      <line x1="540" y1="8" x2="540" y2="52" stroke="#a855f7" stroke-width="3" stroke-linecap="round"/>
+      <line x1="550" y1="4" x2="550" y2="56" stroke="#f59e0b" stroke-width="3" stroke-linecap="round"/>
+      <line x1="560" y1="12" x2="560" y2="48" stroke="#f59e0b" stroke-width="3" stroke-linecap="round"/>
+      <line x1="570" y1="2" x2="570" y2="58" stroke="#a855f7" stroke-width="3" stroke-linecap="round"/>
+      <line x1="580" y1="16" x2="580" y2="44" stroke="#a855f7" stroke-width="3" stroke-linecap="round"/>
+      <line x1="590" y1="20" x2="590" y2="40" stroke="#38bdf8" stroke-width="3" stroke-linecap="round"/>
+      <line x1="600" y1="6" x2="600" y2="54" stroke="#38bdf8" stroke-width="3" stroke-linecap="round"/>
+      <line x1="610" y1="14" x2="610" y2="46" stroke="#a855f7" stroke-width="3" stroke-linecap="round"/>
+      <line x1="620" y1="2" x2="620" y2="58" stroke="#a855f7" stroke-width="3" stroke-linecap="round"/>
+      <line x1="630" y1="18" x2="630" y2="42" stroke="#f59e0b" stroke-width="3" stroke-linecap="round"/>
+      <line x1="640" y1="8" x2="640" y2="52" stroke="#f59e0b" stroke-width="3" stroke-linecap="round"/>
+      <line x1="650" y1="4" x2="650" y2="56" stroke="#a855f7" stroke-width="3" stroke-linecap="round"/>
+      <line x1="660" y1="12" x2="660" y2="48" stroke="#a855f7" stroke-width="3" stroke-linecap="round"/>
+      <line x1="670" y1="2" x2="670" y2="58" stroke="#38bdf8" stroke-width="3" stroke-linecap="round"/>
+      <line x1="680" y1="16" x2="680" y2="44" stroke="#38bdf8" stroke-width="3" stroke-linecap="round"/>
+    </g>
+
+    <!-- Scrubber -->
+    <line x1="450" y1="16" x2="450" y2="80" stroke="#ffffff" stroke-width="2"/>
+    <circle cx="450" cy="16" r="5" fill="#ffffff"/>
+
+    <!-- Timestamps -->
+    <text x="960" y="52" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" fill="#e2e8f0">00:34:12 / 01:24:18</text>
+  </g>
+
+  <!-- Left: Live Transcription Pane -->
+  <g transform="translate(48, 202)">
+    <rect width="660" height="500" rx="18" fill="#110921" stroke="#9333ea" stroke-opacity="0.3" stroke-width="1"/>
+    
+    <!-- Pane Header -->
+    <text x="24" y="38" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="17" font-weight="700" fill="#ffffff">Live Legal Transcription</text>
+    <rect x="230" y="22" width="130" height="24" rx="6" fill="#10b981" fill-opacity="0.2"/>
+    <text x="240" y="38" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="700" fill="#10b981">99.4% ACCURACY</text>
+
+    <!-- Dialogue 1 -->
+    <g transform="translate(24, 68)">
+      <text x="0" y="16" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="700" fill="#38bdf8">SPEAKER 1 (ATTORNEY MARTINEZ) • [00:33:50]</text>
+      <text x="0" y="38" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="400" fill="#e2e8f0" line-height="22">
+        Can you confirm whether the <tspan fill="#f59e0b" font-weight="600">indemnification clause</tspan> under Section 4.2 was agreed
+      </text>
+      <text x="0" y="58" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="400" fill="#e2e8f0">
+        upon prior to the execution of the master services agreement?
+      </text>
+    </g>
+
+    <!-- Dialogue 2 (Active speech) -->
+    <g transform="translate(24, 150)">
+      <rect x="-10" y="0" width="620" height="110" rx="12" fill="#1a0f30" stroke="#9333ea" stroke-opacity="0.5"/>
+      <text x="10" y="24" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="700" fill="#ec4899">SPEAKER 2 (DEFENDANT WITNESS) • [00:34:02] • LIVE</text>
+      <text x="10" y="50" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="500" fill="#ffffff">
+        Yes, counsel. The <tspan fill="#f59e0b" font-weight="700">force majeure</tspan> addendum and liability caps were reviewed
+      </text>
+      <text x="10" y="74" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="500" fill="#ffffff">
+        by our general counsel on March 14th without exceptions.
+      </text>
+      <text x="10" y="98" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="600" fill="#10b981">✓ Legal terms detected: [Force Majeure (Black's Law §402), Indemnity]</text>
+    </g>
+
+    <!-- Dialogue 3 -->
+    <g transform="translate(24, 280)">
+      <text x="0" y="16" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="700" fill="#38bdf8">SPEAKER 1 (ATTORNEY MARTINEZ) • [00:34:14]</text>
+      <text x="0" y="38" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="400" fill="#e2e8f0">
+        Let the record reflect that Exhibit C is now being marked for identification.
+      </text>
+    </g>
+  </g>
+
+  <!-- Right: Smart Summary & Translation Pane -->
+  <g transform="translate(732, 202)">
+    <rect width="420" height="500" rx="18" fill="#110921" stroke="#9333ea" stroke-opacity="0.3" stroke-width="1"/>
+    
+    <text x="24" y="38" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="17" font-weight="700" fill="#ffffff">AI Legal Synthesis &amp; Translation</text>
+
+    <!-- Language selector -->
+    <g transform="translate(24, 58)">
+      <rect width="80" height="26" rx="6" fill="#9333ea"/>
+      <text x="18" y="17" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="700" fill="#ffffff">ENGLISH</text>
+      <rect x="90" y="0" width="80" height="26" rx="6" fill="#1e1038" stroke="#9333ea" stroke-opacity="0.4"/>
+      <text x="106" y="17" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="600" fill="#94a3b8">SPANISH</text>
+      <rect x="180" y="0" width="80" height="26" rx="6" fill="#1e1038" stroke="#9333ea" stroke-opacity="0.4"/>
+      <text x="198" y="17" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="600" fill="#94a3b8">FRENCH</text>
+    </g>
+
+    <!-- Summary Box 1 -->
+    <g transform="translate(24, 106)">
+      <rect width="372" height="150" rx="12" fill="#190e2f" stroke="#9333ea" stroke-opacity="0.3"/>
+      <text x="16" y="28" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700" fill="#f59e0b">⚖ KEY TESTIMONY TAKEAWAYS</text>
+      <text x="16" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500" fill="#e2e8f0">• Witness confirmed approval of Section 4.2 indemnity.</text>
+      <text x="16" y="78" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500" fill="#e2e8f0">• Signed date established as March 14, 2026.</text>
+      <text x="16" y="102" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500" fill="#e2e8f0">• Exhibit C introduced as primary defense reference.</text>
+      <text x="16" y="130" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="700" fill="#10b981">Certified Legal NLP Pipeline</text>
+    </g>
+
+    <!-- Spanish translation snippet -->
+    <g transform="translate(24, 276)">
+      <rect width="372" height="170" rx="12" fill="#190e2f" stroke="#38bdf8" stroke-opacity="0.3"/>
+      <text x="16" y="28" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700" fill="#38bdf8">🌐 BILINGUAL TRANSLATION (ES)</text>
+      <text x="16" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-style="italic" fill="#cbd5e1">"Sí, señor abogado. La cláusula de fuerza mayor y</text>
+      <text x="16" y="74" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-style="italic" fill="#cbd5e1">los límites de responsabilidad fueron revisados por nuestro</text>
+      <text x="16" y="94" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-style="italic" fill="#cbd5e1">asesor legal general el 14 de marzo sin excepciones."</text>
+      <text x="16" y="132" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="700" fill="#a855f7">Model: LexiMind Neural Legal Translator</text>
+    </g>
+  </g>
+</svg>
